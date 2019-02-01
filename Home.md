@@ -8,7 +8,7 @@ We are gamifying network adoption by creating a series of achievements that may 
 
 To claim an achievement [create an issue](https://github.com/Equibit/Testnet-Alpha/issues) with the name of the achievement in the title.
 
-### Node-runner Achievement
+### First Step: Node-runner Achievement
 
 To unlock the Node-runner achievement:
 * Install the [EQB node](EQB-Node) software
