@@ -12,7 +12,7 @@
 * Optionally customize `start-bfgminer.bat` 
   * Generate a miner address by running this command in the `eqb-node` folder:
   * `equibit-cli.exe -datadir=data getnewaddress EQBminer bech32`
-  * You should get an address that looks like `tq1qwyna27dgdf8jd05uzujna5gea0kxsuyu5h9k5u`
+  * You should get an address that looks like `eqbtestnet1qrappns9a3rvhz6xtegh9nywcazmq3kt08z0ec6`
   * Replace the address in `start-bfgminer.bat` with your own after the `--generate-to` option
   * If you changed the RPC name or password in `data\equibit.conf` you will have to update them here too
 
