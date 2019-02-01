@@ -6,7 +6,7 @@ It has only been tested with AMD and CPU mining. Please tell us how it works for
 The easiest way to try it is to use Docker:
 
 ```
-docker run --rm -it --network host darvs/eqbminer-ppa:v01.00 eqbminer -u equibit -p equibit --generate-to "tq1qwc2y5886d4z90yt0ecapx58gsl6h5fufcamxq4" --coinbase-sig "AwesomeSauce" -D -o http://localhost:18331 --no-default-config -S auto --algo keccak
+docker run --rm -it --network host darvs/eqbminer-ppa:v01.00 eqbminer -u equibit -p equibit --generate-to "eqbtestnet1qrappns9a3rvhz6xtegh9nywcazmq3kt08z0ec6" --coinbase-sig "AwesomeSauce" -D -o http://localhost:18331 --no-default-config -S auto --algo keccak
 ```
 
 This would start a CPU-Only miner that would connect to the node at http://localhost:18331 , but you can replace everything after the eqbminer line with standard bfgminer arguments.
