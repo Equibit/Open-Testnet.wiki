@@ -1,5 +1,27 @@
 # Release Notes
 
+## v02.08
+
+This is a maintenance release, just automated tests and refactoring. Upgrading is optional.
+
+If you are upgrading from a v01.25 or previous wallet and want to keep any EQB received first export the wallet before upgrading:
+```
+equibit-cli -datadir=[path] dumpwallet mywallet
+```
+The command will output the path to the wallet file:
+```
+{
+  "filename": "/home/david/Equibit/mywallet"
+}
+```
+You can use any valid file name in place of `mywallet`.
+Then upgrade the node, then import the wallet:
+```
+equibit-cli -datadir=[path] importwallet mywallet
+```
+This can take a long time depending on how big the wallet file is so be patient.
+(Hundreds of thousands of transactions can take more than an hour to import.)
+
 ## v02.01
 
 * Sets the wallet version to 0.2.1 to correspond with the node version.
@@ -32,7 +54,7 @@ First testnet release.
 
 ## Windows binaries
 
-* Download and unpack [eqb-node-0201.zip](https://www.dropbox.com/s/sc9tu3ye7fb6stf/eqb-node-0201.zip?dl=0) to your local drive
+* Download and unpack [eqb-node-0208.zip](https://www.dropbox.com/s/55m90rhzvumt5vl/eqb-node-0208.zip?dl=0) to your local drive
 * Optionally customize `data\equibit.conf` (doc TBD)
 * Run `start-node.bat` to launch the equibit testnet node
 * Run `monitor-log.bat` to ensure it syncs OK
@@ -46,7 +68,7 @@ To run natively on Ubuntu you will have to build from source. If you're comforta
 * Acquire read-access to https://github.com/Equibit/equibit-core
 * Run `git clone https://github.com/Equibit/equibit-core`
 * cd to `equibit-core`
-* Run `git fetch && git checkout v0.02.01` 
+* Run `git fetch && git checkout v0.02.08` 
 * Follow Ubuntu build instructions in the [README](https://github.com/Equibit/equibit-core/blob/dev/doc/build-unix.md) 
 
 ## Docker
@@ -54,7 +76,7 @@ To run natively on Ubuntu you will have to build from source. If you're comforta
 * You'll probably want to install [Docker](https://www.docker.com/products/docker-desktop)
 * Create a data folder
 * Add a configuration file `equibit.conf` to the folder (see template below)
-* Start the node: `docker run --rm --name testnet -p 17331:17331 -p 18331:18331 -v [data folder]:/data -d macterra/eqb-testnet:v02.01`
+* Start the node: `docker run --rm --name testnet -p 17331:17331 -p 18331:18331 -v [data folder]:/data -d macterra/eqb-testnet:v02.08`
   * Substitute the path for your own data folders
   * Expose the same ports that is specified in the `equibit.conf` file 
   * The 17331 port should be exposed if you are running a seed node (specify `listen=1` in the config file and add port forwarding if you are behind a firewall)
