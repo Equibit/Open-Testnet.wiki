@@ -10,10 +10,10 @@ Please provide a github name, node name (uacomment), node version, operating sys
 | Jorgeminator | Jorgeminator | Statsy            | v01.18  | Ubuntu  | yes    | Nvidia GeForce GTX 1080      |  750MH/s |
 | Jorgeminator | Jorgeminator | Nodey-McNodeface  | v01.25  | Windows | no     |                              |          |
 | Jorgeminator | Jorgeminator | Little-Nifty-...  | v01.25  | Windows | no     |                              |          |
-| macterra     | David        | deadpool-[123]    | v01.25  | Ubuntu  | yes    | CPU                          |    8MH/s |
-| macterra     | David        | star-lord-[123]   | v01.25  | Docker  | yes    | Nvidia Quadro P500           |   20MH/s |
-| macterra     | David        | xenomorph         | v01.25  | Windows | yes    | Nvidia GeForce GTX 770       |   60MH/s |
-| macterra     | David        | morningstar       | v01.25  | Windows | no     |                              |          |
+| macterra     | David        | deadpool-[123]    | v02.01  | Ubuntu  | yes    | CPU                          |    8MH/s |
+| macterra     | David        | star-lord-[123]   | v02.01  | Docker  | yes    | Nvidia Quadro P500           |   20MH/s |
+| macterra     | David        | xenomorph         | v02.01  | Windows | yes    | Nvidia GeForce GTX 770       |   60MH/s |
+| macterra     | David        | morningstar       | v02.08  | Windows | no     |                              |          |
 | darvs        | darvs        | jupiter-minining-1| v01.11  | Ubuntu  | yes    | 2 x AMD Rx580 (@242MH/s)     |          |
 |              |              |                   |         |         |        | 2 x AMD Rx570 (@223MH/s)     |  930MH/s |
 | prometheus13 | Prometheus13 | prometheus        | v01.11  | Windows | yes    | AMD Radeon 8330              |    5MH/s |
