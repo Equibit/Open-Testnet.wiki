@@ -8,8 +8,6 @@ Please provide a github name, node name (uacomment), node version, operating sys
 | ------------ | ------------ | ----------------- | ------- | ------- | ------ | ---------------------------- | -------- |
 | flaxscrip    | Christian    | Reb00ting_Extr0py | v01.11  | Windows | yes    | NVidia GeForce GTX 1080      |  750MH/s |
 | Jorgeminator | Jorgeminator | Statsy            | v01.18  | Ubuntu  | yes    | Nvidia GeForce GTX 1080      |  750MH/s |
-| Jorgeminator | Jorgeminator | Nodey-McNodeface  | v01.25  | Windows | no     |                              |          |
-| Jorgeminator | Jorgeminator | Little-Nifty-...  | v01.25  | Windows | no     |                              |          |
 | macterra     | David        | deadpool-[123]    | v02.01  | Ubuntu  | yes    | CPU                          |    8MH/s |
 | macterra     | David        | star-lord-[123]   | v02.01  | Docker  | yes    | Nvidia Quadro P500           |   20MH/s |
 | macterra     | David        | xenomorph         | v02.01  | Windows | yes    | Nvidia GeForce GTX 770       |   60MH/s |
