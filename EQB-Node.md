@@ -4,6 +4,8 @@
 
 This is a maintenance release, just automated tests and refactoring. Upgrading is optional.
 
+### upgrading wallets from v01.* to v02.*
+
 If you are upgrading from a v01.25 or previous wallet and want to keep any EQB received first export the wallet before upgrading:
 ```
 equibit-cli -datadir=[path] dumpwallet mywallet
@@ -21,6 +23,19 @@ equibit-cli -datadir=[path] importwallet mywallet
 ```
 This can take a long time depending on how big the wallet file is so be patient.
 (Hundreds of thousands of transactions can take more than an hour to import.)
+
+If you are running the node in a docker container you will want to dump the wallet to the `/data` folder:
+
+Login to a bash shell first
+```
+docker exec -it [container id] bash
+% ec dumpwallet /data/mywallet
+```
+
+Then after upgrading to v02 you can run `ec` directly from docker:
+```
+docker exec [container id] ec importwallet /data/mywallet
+```
 
 ## v02.01
 
