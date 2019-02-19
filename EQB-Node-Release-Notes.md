@@ -1,3 +1,14 @@
+## v02.15
+
+With the completion of [issue #117](https://github.com/equibit/equibit-core/issues/117) which converts rpcauth to SHA-3 the core software is "feature-complete" for mainnet. Note that besides the Equibit rebranding the initial feature set includes
+* SHA-3 hash
+* logistic curve block subsidies
+* Dark Gravity Wave difficulty adjustment
+* all BIPs activated as of Bitcoin 0.16.3 enabled  
+
+Notably the feature set will not include security issuance in the first mainnet release, we're aiming for an MVP first meaning mineable and tradeable tokens.
+
+Except for rpcauth credentials, this release is backwards compatible and upgrading is optional. There is a new [python script](https://github.com/Equibit/equibit-core/blob/dev/share/rpcauth/eqb_rpcauth.py) to generate a SHA-3 compatible password for rpcauth.
 
 ## v02.08
 
