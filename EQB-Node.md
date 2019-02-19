@@ -4,7 +4,7 @@ See [Release Notes](EQB-Node-Release-Notes)
 
 ## Windows binaries
 
-* Download and unpack [eqb-node-0208.zip](https://www.dropbox.com/s/55m90rhzvumt5vl/eqb-node-0208.zip?dl=0) to your local drive
+* Download and unpack [eqb-node-0208.zip](https://www.dropbox.com/s/55m90rhzvumt5vl/eqb-node-0208.zip?dl=0) to your local drive (or optionally test the [mingw binaries](https://github.com/Equibit/CoreBinaries/archive/v0.02.15.zip) generated in an automated build)
 * Optionally customize `data\equibit.conf` (doc TBD)
 * Run `start-node.bat` to launch the equibit testnet node
 * Run `monitor-log.bat` to ensure it syncs OK
@@ -18,7 +18,7 @@ To run natively on Ubuntu you will have to build from source. If you're comforta
 * Acquire read-access to https://github.com/Equibit/equibit-core
 * Run `git clone https://github.com/Equibit/equibit-core`
 * cd to `equibit-core`
-* Run `git fetch && git checkout v0.02.08` 
+* Run `git fetch && git checkout v0.02.15` 
 * Follow Ubuntu build instructions in the [README](https://github.com/Equibit/equibit-core/blob/dev/doc/build-unix.md) 
 
 ## Docker
@@ -26,7 +26,7 @@ To run natively on Ubuntu you will have to build from source. If you're comforta
 * You'll probably want to install [Docker](https://www.docker.com/products/docker-desktop)
 * Create a data folder
 * Add a configuration file `equibit.conf` to the folder (see template below)
-* Start the node: `docker run --rm --name testnet -p 17331:17331 -p 18331:18331 -v [data folder]:/data -d macterra/eqb-testnet:v02.08`
+* Start the node: `docker run --rm --name testnet -p 17331:17331 -p 18331:18331 -v [data folder]:/data -d macterra/eqb-testnet:v02.15`
   * Substitute the path for your own data folders
   * Expose the same ports that is specified in the `equibit.conf` file 
   * The 17331 port should be exposed if you are running a seed node (specify `listen=1` in the config file and add port forwarding if you are behind a firewall)
