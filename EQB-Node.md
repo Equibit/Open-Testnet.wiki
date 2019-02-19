@@ -4,7 +4,7 @@ See [Release Notes](EQB-Node-Release-Notes)
 
 ## Windows binaries
 
-* Download and unpack [eqb-node-0208.zip](https://www.dropbox.com/s/55m90rhzvumt5vl/eqb-node-0208.zip?dl=0) to your local drive (or optionally test the [mingw binaries](https://github.com/Equibit/CoreBinaries/archive/v0.02.15.zip) generated in an automated build)
+* Download and unpack [eqb-node-0215.zip](https://www.dropbox.com/s/bdx6kcb4en6vcu7/eqb-node-0215.zip?dl=0) to your local drive (or optionally test the [mingw binaries](https://github.com/Equibit/CoreBinaries/archive/v0.02.15.zip) generated in an automated build)
 * Optionally customize `data\equibit.conf` (doc TBD)
 * Run `start-node.bat` to launch the equibit testnet node
 * Run `monitor-log.bat` to ensure it syncs OK
