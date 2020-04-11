@@ -15,11 +15,9 @@ When running the batch files under Windows 10, Windows Defender will likely popu
 
 To run natively on Ubuntu you will have to build from source. If you're comfortable with git and build tools you should be good to go.
 
-* Acquire read-access to https://github.com/Equibit/equibit-core
-* Run `git clone https://github.com/Equibit/equibit-core`
-* cd to `equibit-core`
-* Run `git fetch && git checkout v0.02.15` 
-* Follow Ubuntu build instructions in the [README](https://github.com/Equibit/equibit-core/blob/dev/doc/build-unix.md) 
+* Run `git clone https://github.com/Equibit/equibit`
+* cd to `equibit`
+* Follow Ubuntu build instructions in the [README](https://github.com/Equibit/equibit/blob/dev/doc/build-unix.md) 
 
 ### Ubuntu Service
 
