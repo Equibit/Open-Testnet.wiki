@@ -4,14 +4,44 @@ See [Release Notes](EQB-Node-Release-Notes)
 
 ## Windows binaries
 
-* Download and unpack [eqb-node-0215.zip](https://www.dropbox.com/s/bdx6kcb4en6vcu7/eqb-node-0215.zip?dl=0) to your local drive (or optionally test the [mingw binaries](https://github.com/Equibit/CoreBinaries/archive/v0.02.15.zip) generated in an automated build)
+* Download and unpack [equibit-node-win64.zip](https://www.dropbox.com/s/gvhz2ph2xga7tzj/equibit-node-win64.zip?dl=0) to your local drive
 * Optionally customize `data\equibit.conf` (doc TBD)
-* Run `start-node.bat` to launch the equibit testnet node
-* Run `monitor-log.bat` to ensure it syncs OK
+* Run `start-node.bat` to launch the Equibit node
 
 When running the batch files under Windows 10, Windows Defender will likely popup a warning for an "unrecognized app". Click the "More info" followed by "Run anyway".
 
-## Ubuntu
+## Windows from source
+
+* Install Visual Studio 2019 (Community Edition or higher)
+* Create a directory to hold Equibit source directories - for example `source`
+* Install vcpkg into `source\vcpkg` by following the instructions on the [vcpkg Github](https://github.com/microsoft/vcpkg)
+* Install the packages that the Equibit node requires:
+  * `vcpkg install boost:x64-windows-static`
+  * `vcpkg install libevent:x64-windows-static`
+  * `vcpkg install openssl:x64-windows-static`
+  * `vcpkg install zeromq:x64-windows-static`
+  * `vcpkg install berkeleydb:x64-windows-static`
+  * `secp256k1:x64-windows-static`
+* Clone LevelDB 1.22 from the Github repository (from the `source` directory):
+  * `git clone --recurse-submodules https://github.com/google/leveldb.git`
+  * `cd leveldb`
+  * `git checkout 1.22`
+* Build LevelDB 1.22:
+  * `cmake -G "Visual Studio 16" -A x64`
+  * Open leveldb.sln in Visual Studio
+  * Change active solution configuration to Release
+  * Change the runtime library configuration for the leveldb project from multi-threaded DLL to multi-threaded, so that static libraries will be generated
+  * Build the leveldb project
+* Clone and build the Equibit node (from the `source` directory):
+  * `git clone https://github.com/Equibit/equibit`
+  * If a different directory structure was used, edit `equibit\build_msvc\common.vcxproj` to set the paths for VCPkgDir and LevelDBDir
+  * Open `build_msvc\equibit.sln` in Visual Studio
+  * Optionally change the solution to the Debug configuration
+  * Build the solution
+
+The binaries will be generated in the `build_msvc\x64\Release` directory.
+
+## Ubuntu from source
 
 To run natively on Ubuntu you will have to build from source. If you're comfortable with git and build tools you should be good to go.
 
