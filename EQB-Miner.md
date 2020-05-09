@@ -8,7 +8,7 @@
 
 ## Windows binaries
 
-* Download and unpack [eqb-miner-0104.zip](https://www.dropbox.com/s/3n3fo2acathxnun/eqb-miner-0104.zip?dl=0) to your local drive
+* Download the miner binaries
 * Optionally customize `start-bfgminer.bat` 
   * Generate a miner address by running this command in the `eqb-node` folder:
   * `equibit-cli.exe -datadir=data getnewaddress EQBminer bech32`
